@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anniversaire</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script src="jquery-3.7.1.min.js"></script>
+
+<div>
+     
+    <p id="h11">Joyeux Anniversaire!</p>
+    <br>
+    <p id="h22" style="display: none;"> Happy Birthday!</p><br>
+    <br>
+    <p id="h23" style="display: none;">Feliz Cumpleaños!</p>
+    <br>
+    <p id="h24" style="display: none;">Buon compleanno!</p>
+    <br>
+</div>
+<div>
+    <img id="imagen" src="hb.jpg" alt="Erreur" style="display: none;">
+
+</div>
+    <script>
+
+        $(document).ready(function(){
+            $('#h11').click(function(){
+                $('#h22').slideToggle(1000);
+            })
+        })
+        $(document).ready(function(){
+            $('#h22').click(function(){
+                $('#h23').slideToggle(1000);
+            })
+        })
+
+        $(document).ready(function(){
+            $('#h23').click(function(){
+                $('#h24').slideToggle(1000);
+            })
+        })
+        $(document).ready(function(){
+            $('#h24').click(function(){
+            $('#h25').show()
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            $('#imagen').fadeOut(2000)
+            $('#imagen').fadeIn(2000)
+            let x = new Audio ("sound.mp3")
+            x.play();
+
+            
+            })
+        })
+
+    
+
+
+    </script>
+    
+</body>
+</html>

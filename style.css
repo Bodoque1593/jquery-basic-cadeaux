@@ -1,0 +1,45 @@
+body{
+    background-color: pink;
+    border-radius: 200px;
+    text-align: center;
+    color: white;
+    display: flex;
+    margin: 100px;
+    align-items: center;
+    flex-direction: column;
+}
+
+p{
+   border-radius: 50px;
+   color: white;
+   padding: 30px;
+   font-family: 'Times New Roman', Times, serif;
+   text-align: center;
+   font-size: 28px;
+}
+#h11{
+   background-color: aqua;
+
+}
+#h22{
+   background-color: orange;
+}
+
+#h23{
+   background-color: purple;
+}
+#h24{
+   background-color: greenyellow;
+}
+
+
+#imagen{
+   position:fixed;
+   top:0;
+   left:0;
+   width: 100%; 
+   height: 100%; 
+   object-fit: cover;
+   display: none;
+
+}
